@@ -1,50 +1,52 @@
-<h1 align="center">Hi 👋, I'm Shrikar</h1>
-<h3 align="center">Trying to be an ABSOLUTE JUGGERNAUT in machine learning</h3>
-<img align="right" alt="Coding" width="400" src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif">
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f0c29,50:302b63,100:24c6dc&text=Shrikar%20Ramesh&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Machine%20Learning%20%7C%20Agentic%20AI%20%7C%20Research&descSize=20&descAlignY=60&animation=fadeIn&section=header" width="100%" alt="Shrikar Ramesh" />
 
-<p align="left"> <a href="https://twitter.com/shrikar ramesh" target="blank"><img src="https://img.shields.io/twitter/follow/shrikar ramesh?logo=twitter&style=for-the-badge" alt="shrikar ramesh" /></a> </p>
+<a href="https://github.com/ShrikarRamesh"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=24C6DC&center=true&vCenter=true&width=760&height=48&lines=Building+AI+agents+that+actually+ship;Researching+causal+reasoning+in+LLMs;Final-year+B.E.+in+AI+%26+ML;Writing+about+machine+learning+on+Medium" alt="Typing animation" /></a>
 
-- 🌱 I’m currently learning **Machine learning, etc.**
+<br />
 
-- 🎓 I'm currently studying in the **2nd** year *(3rd sem)* of B.E in **AI&ML**
+<img src="https://komarev.com/ghpvc/?username=ShrikarRamesh&label=Profile+views&color=24c6dc&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/ShrikarRamesh?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="Followers" />
 
-- 💬 Ask me about **Python**
+</div>
 
-- ⚒️ Currently learning **Neural Networks and other Advanced Algorithms** 
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="32" height="32" alt="" /> Hey, I'm Shrikar</h2>
 
-- 📫 You can shoot a mail @: **myselfshrikar@gmail.com**
+Final-year engineering student (B.E. in AI & ML, class of 2027) who likes taking an idea from a notebook all the way to something that runs. These days that means agents by day and research by night.
 
-- ⚡ Fun fact:  **This is my 2nd GITHUB account (hopefully I don't loose this)**
+<table>
+  <tr><td width="56" align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="32" height="32" alt="" /></td><td><b>Building agents</b> as an agentic developer intern at TE Connectivity</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="32" height="32" alt="" /></td><td><b>Researching</b> causal reasoning in LLM latents and how optimizers shape interpretability</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f964/512.gif" width="32" height="32" alt="" /></td><td><b>Helping startups</b> with software and AI solutions, from deep learning to the engineering and business side</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="32" height="32" alt="" /></td><td><b>Studying</b> AI & ML at RNS Institute of Technology, Bengaluru</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4dd/512.gif" width="32" height="32" alt="" /></td><td><b>Writing</b> on <a href="https://medium.com/@myselfshrikar">Medium</a>. Latest: <a href="https://medium.com/@myselfshrikar/introduction-to-univariate-linear-regression-188fa0c14aab">Introduction to Univariate Linear Regression</a></td></tr>
+</table>
 
-- 📖 Check out my blogs! : https://medium.com/@myselfshrikar
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="32" height="32" alt="" /> Tech stack</h2>
 
-- ✍🏾Most recent blog: https://medium.com/@myselfshrikar/introduction-to-univariate-linear-regression-188fa0c14aab
+<div align="center">
+<img src="https://skillicons.dev/icons?i=py,c,cpp,pytorch,tensorflow,sklearn,opencv,numpy,pandas,matlab,arduino,blender,git,vscode,html,css&perline=8&theme=dark" alt="Tech stack" />
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ramesh_shrikar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shrikar ramesh" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/shrikar-ramesh-7740bb2a7/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shrikar ramesh" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/shrikar ramesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="shrikar ramesh" height="30" width="40" /></a>
-<a href="https://kaggle.com/tazinga7023" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tazinga7023" height="30" width="40" /></a>
-<a href="https://instagram.com/tazinga7023" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="tazinga7023" height="30" width="40" /></a>
-<a href="https://medium.com/@myselfshrikar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@myselfshrikar" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/profile/myselfshrikar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@myselfshrikar" height="30" width="40" /></a>
-<a href="https://discord.gg/tazinga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="tazinga" height="30" width="40" /></a>
-</p>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" height="32" alt="" /> GitHub stats</h2>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>  </p>
+<div align="center">
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=ShrikarRamesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&count_private=true" alt="GitHub stats" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShrikarRamesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&langs_count=8" alt="Top languages" />
+<img src="https://streak-stats.demolab.com/?user=ShrikarRamesh&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="Streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShrikarRamesh&bg_color=0f0c29&color=24c6dc&line=7c5cff&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=ShrikarRamesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" alt="Trophies" />
+</div>
 
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="32" height="32" alt="" /> Let's connect</h2>
 
-<h3 align="left">Machine learning:</h3>
-<p align = 'left'><a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/288276?v=4" alt="Numpy" width="40" height="40"/> </a><a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a><a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3XwWaTc61vN_zYu30o7a_5CVgOxcelBvSiA&s" alt="Matplotlib" width="40" height="40"/> </a></p>
+<div align="center">
+<a href="https://www.linkedin.com/in/shrikar-ramesh-7740bb2a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://medium.com/@myselfshrikar"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://kaggle.com/tazinga7023"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="https://www.hackerrank.com/profile/myselfshrikar"><img src="https://img.shields.io/badge/HackerRank-00A86B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+<a href="mailto:myselfshrikar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
 
-<h3 align="left">Exploring:</h3>
-<p align = 'left'></a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a><a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a></p>
-
-<h3 align="left">Softwares/IDEs: </h3>
-<p> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a>
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.freebiesupply.com/logos/large/2x/visual-studio-code-logo-png-transparent.png" alt="c" width="40" height="40"/> </a> <a href="https://jupyter.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/YourIPaddress/YourIPAddress/blob/main/Resoucres/JupyterLogo.png" alt="c" width="40" height="40"/> </a> <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer"> <img src="https://github.com/YourIPaddress/YourIPAddress/blob/main/Resoucres/Pycharm.png" alt="c" width="40" height="40"/> </a> <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"> <img src="https://imgs.search.brave.com/oVC0pN14plIhQFpaeLdkNQvVfe02rEj9B2KdxmLV9Jk/rs:fit:500:0:0/g:ce/aHR0cHM6Ly9icmFu/ZHNsb2dvcy5jb20v/d3AtY29udGVudC91/cGxvYWRzL2ltYWdl/cy9pbnRlbGxpai1p/ZGVhLWxvZ28ucG5n" alt="c" width="40" height="40"/> </a><a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a></p>
-
-<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=YourIPaddress&theme=highcontrast&hide_border=true" alt="GitHub Streak" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:24c6dc,50:302b63,100:0f0c29&section=footer" width="100%" alt="" />
