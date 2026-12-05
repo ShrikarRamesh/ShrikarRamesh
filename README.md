@@ -11,25 +11,25 @@
 
 </div>
 
-<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="32" height="32" alt="" /> Hey, I'm Shrikar</h2>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="32" height="32" alt="👋" /> Hey, I'm Shrikar</h2>
 
 Final-year engineering student (B.E. in AI & ML, class of 2027) who likes taking an idea from a notebook all the way to something that runs. These days that means agents by day and research by night.
 
 <table>
-  <tr><td width="56" align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="32" height="32" alt="" /></td><td><b>Building agents</b> as an agentic developer intern at TE Connectivity</td></tr>
-  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="32" height="32" alt="" /></td><td><b>Researching</b> causal reasoning in LLM latents and how optimizers shape interpretability</td></tr>
-  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" height="32" alt="" /></td><td><b>Helping startups</b> with software and AI solutions, from deep learning to the engineering and business side</td></tr>
-  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="32" height="32" alt="" /></td><td><b>Studying</b> AI & ML at RNS Institute of Technology, Bengaluru</td></tr>
-  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4dd/512.gif" width="32" height="32" alt="" /></td><td><b>Writing</b> on <a href="https://medium.com/@myselfshrikar">Medium</a>. Latest: <a href="https://medium.com/@myselfshrikar/introduction-to-univariate-linear-regression-188fa0c14aab">Introduction to Univariate Linear Regression</a></td></tr>
+  <tr><td width="56" align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="32" height="32" alt="🤖" /></td><td><b>Building agents</b> as an agentic developer intern at TE Connectivity</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="32" height="32" alt="🧠" /></td><td><b>Researching</b> causal reasoning in LLM latents and how optimizers shape interpretability</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" height="32" alt="🚀" /></td><td><b>Helping startups</b> with software and AI solutions, from deep learning to the engineering and business side</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="32" height="32" alt="🎓" /></td><td><b>Studying</b> AI & ML at RNS Institute of Technology, Bengaluru</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="32" height="32" alt="💡" /></td><td><b>Writing</b> on <a href="https://medium.com/@myselfshrikar">Medium</a>. Latest: <a href="https://medium.com/@myselfshrikar/introduction-to-univariate-linear-regression-188fa0c14aab">Introduction to Univariate Linear Regression</a></td></tr>
 </table>
 
-<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="32" height="32" alt="" /> Tech stack</h2>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="32" height="32" alt="💻" /> Tech stack</h2>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,c,cpp,pytorch,tensorflow,sklearn,opencv,numpy,pandas,matlab,arduino,blender,git,vscode,html,css&perline=8&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=py,c,cpp,pytorch,tensorflow,sklearn,opencv,matlab,arduino,blender,git,vscode,html,css&perline=7&theme=dark" alt="Tech stack" />
 </div>
 
-<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" height="32" alt="" /> GitHub stats</h2>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" height="32" alt="📊" /> GitHub stats</h2>
 
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=ShrikarRamesh&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="Streak" />
@@ -40,7 +40,7 @@ Final-year engineering student (B.E. in AI & ML, class of 2027) who likes taking
 <img height="180" src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
 </div>
 
-<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="32" height="32" alt="" /> Let's connect</h2>
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="32" height="32" alt="🤝" /> Let's connect</h2>
 
 <div align="center">
 <a href="https://www.linkedin.com/in/shrikar-ramesh-7740bb2a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
