@@ -18,7 +18,7 @@ Final-year engineering student (B.E. in AI & ML, class of 2027) who likes taking
 <table>
   <tr><td width="56" align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="32" height="32" alt="" /></td><td><b>Building agents</b> as an agentic developer intern at TE Connectivity</td></tr>
   <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="32" height="32" alt="" /></td><td><b>Researching</b> causal reasoning in LLM latents and how optimizers shape interpretability</td></tr>
-  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f964/512.gif" width="32" height="32" alt="" /></td><td><b>Helping startups</b> with software and AI solutions, from deep learning to the engineering and business side</td></tr>
+  <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" height="32" alt="" /></td><td><b>Helping startups</b> with software and AI solutions, from deep learning to the engineering and business side</td></tr>
   <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="32" height="32" alt="" /></td><td><b>Studying</b> AI & ML at RNS Institute of Technology, Bengaluru</td></tr>
   <tr><td align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4dd/512.gif" width="32" height="32" alt="" /></td><td><b>Writing</b> on <a href="https://medium.com/@myselfshrikar">Medium</a>. Latest: <a href="https://medium.com/@myselfshrikar/introduction-to-univariate-linear-regression-188fa0c14aab">Introduction to Univariate Linear Regression</a></td></tr>
 </table>
@@ -32,11 +32,12 @@ Final-year engineering student (B.E. in AI & ML, class of 2027) who likes taking
 <h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" height="32" alt="" /> GitHub stats</h2>
 
 <div align="center">
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=ShrikarRamesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&count_private=true" alt="GitHub stats" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShrikarRamesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&langs_count=8" alt="Top languages" />
 <img src="https://streak-stats.demolab.com/?user=ShrikarRamesh&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="Streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShrikarRamesh&bg_color=0f0c29&color=24c6dc&line=7c5cff&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
-<img src="https://github-profile-trophy.vercel.app/?username=ShrikarRamesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" alt="Trophies" />
+<br />
+<img height="180" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" />
+<img height="180" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
+<img height="180" src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
 </div>
 
 <h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="32" height="32" alt="" /> Let's connect</h2>
